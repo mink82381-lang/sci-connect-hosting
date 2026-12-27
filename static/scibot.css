@@ -1,0 +1,36 @@
+/* SCI Bot · in-page FAQ widget, intentionally independent of application routes */
+#scibot-root{position:fixed;bottom:24px;right:24px;z-index:200;--bot-deep:#102e1c;--bot-green:#237346;--bot-mint:#baf2cd;font-family:inherit}
+#scibot-root *{box-sizing:border-box}
+#scibot-root [hidden]{display:none!important}
+#scibot-launch{display:flex;gap:8px;align-items:center;border:1px solid #bbefcb;background:linear-gradient(128deg,#f9fff9,#dff8e6);color:#17452d;border-radius:100px;padding:4px 17px 4px 5px;cursor:pointer;box-shadow:0 12px 40px #07190e3b;font-size:12px;font-weight:900;letter-spacing:.01em;transition:transform .2s,box-shadow .2s;position:relative;min-height:66px}
+#scibot-launch:hover,#scibot-launch:focus-visible{transform:translateY(-3px);box-shadow:0 17px 43px #07190e57}
+#scibot-launch img{width:57px;height:57px;object-fit:contain;filter:drop-shadow(0 4px 4px #164e3025);animation:bot-idle 5s ease-in-out infinite}
+.scibot-online{width:7px;height:7px;display:inline-block;border-radius:50%;background:#44b26b;box-shadow:0 0 0 3px #a1e8b7;align-self:center;margin-left:3px}
+.scibot-panel{position:absolute;right:0;bottom:84px;width:min(395px,calc(100vw - 24px));height:min(605px,calc(100dvh - 132px));border:1px solid #cae6d2;border-radius:21px;background:#fafffa;box-shadow:0 28px 80px #041b12a8;overflow:hidden;display:flex;flex-direction:column;animation:scibot-open .24s cubic-bezier(.2,.8,.2,1)}
+.scibot-header{display:flex;align-items:center;gap:7px;padding:14px 13px 15px 9px;min-height:103px;background:radial-gradient(circle at 24% 50%,#2c865056,transparent 59%),linear-gradient(125deg,#103922,#091f14);color:#eaffef;position:relative;flex:none}
+.scibot-header>img{width:83px;height:83px;object-fit:contain;align-self:center;filter:drop-shadow(0 6px 7px #0004)}
+.scibot-header>div{min-width:0;flex:1}.scibot-kicker{display:block;font-size:7px;letter-spacing:.13em;font-weight:900;color:#9addb1;margin-bottom:5px}
+.scibot-header h2{font-size:21px;letter-spacing:-.055em;color:#fff;margin:0}.scibot-header h2 span{font-size:12px;color:#c5f6ca;margin-left:3px}
+.scibot-header p{font-size:10px;margin:5px 0 0;color:#b1d6bd}
+#scibot-close{border:1px solid #ffffff38;color:#e7fae8;background:#ffffff0c;align-self:flex-start;border-radius:9px;cursor:pointer;width:32px;height:32px;font-size:25px;line-height:1}
+.scibot-messages{flex:1;min-height:0;overflow:auto;padding:18px 14px 9px;display:flex;flex-direction:column;gap:13px;overscroll-behavior:contain;background:linear-gradient(180deg,#f7fcf7,#fff)}
+.scibot-line{display:flex;align-items:flex-end;gap:7px}.scibot-line>img{width:39px;height:42px;object-fit:contain;flex:none;align-self:flex-end}
+.scibot-user{justify-content:flex-end}.scibot-bubble{background:#edf7ef;border:1px solid #d6e8da;color:#1c3b29;padding:11px 12px;border-radius:13px 13px 13px 3px;max-width:303px;font-size:12px;line-height:1.55;box-shadow:0 3px 10px #0d331013}
+.scibot-bubble p{margin:0;white-space:pre-wrap;overflow-wrap:anywhere}.scibot-user .scibot-bubble{background:#237346;color:#fff;border-color:#237346;border-radius:13px 13px 3px 13px}
+.scibot-route{display:inline-flex;margin-top:11px;color:#176a39;border:1px solid #b5dec0;padding:7px 10px;border-radius:8px;font-size:11px;font-weight:850;text-decoration:none;background:white}
+.scibot-route:hover{background:#e5f9e8}
+.scibot-suggestions{display:flex;gap:6px;overflow-x:auto;padding:9px 12px;border-top:1px solid #e5eee6;scrollbar-width:thin;flex:none}
+.scibot-suggestions button{border:1px solid #b9e0c2;border-radius:100px;background:#fff;color:#27623d;font-weight:800;font-size:10px;padding:8px 10px;white-space:nowrap;cursor:pointer}
+.scibot-suggestions button:hover{background:#e6f8eb}
+.scibot-form{display:flex;padding:8px 12px 4px;gap:8px;flex:none}
+.scibot-form input{flex:1;min-width:0;padding:11px 12px;border:1px solid #c9e0ce;border-radius:11px;background:#fff;font-size:12px;color:#173e27;min-height:43px}
+.scibot-form button{background:#237346;color:#fff;border:0;border-radius:10px;width:44px;cursor:pointer;font-size:17px}
+.scibot-form button:hover{background:#125732}
+.scibot-disclaimer{font-size:9px;color:#718b76;margin:5px 13px 10px;line-height:1.4;flex:none}
+@keyframes scibot-open{from{opacity:0;transform:translateY(10px) scale(.98)}to{opacity:1;transform:none}}
+@keyframes bot-idle{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+@media(max-width:650px){#scibot-root{bottom:13px;right:12px}#scibot-launch{min-height:56px;padding:3px 12px 3px 3px}#scibot-launch img{width:48px;height:48px}.scibot-panel{bottom:70px;max-height:calc(100dvh - 102px);height:min(615px,calc(100dvh - 102px));width:calc(100vw - 24px)}}
+@media(prefers-reduced-motion:reduce){#scibot-launch img{animation:none}.scibot-panel{animation:none}#scibot-launch{transition:none}}
+/* Crop the upper-body expression on small reply avatars for legibility. */
+.scibot-avatar{width:43px;height:46px;position:relative;flex:none;overflow:hidden;border-radius:15px}
+.scibot-avatar img{position:absolute;width:82px;height:82px;object-fit:contain;left:-19px;top:-10px;max-width:none}

@@ -1,0 +1,57 @@
+/* SCI Connect V3.1 · dark cinematic 3D Sign In, compact operational form */
+.auth-page.auth-genesis-page{min-height:calc(100vh - 88px);grid-template-columns:minmax(0,1.03fr) minmax(440px,.97fr)}
+.auth-genesis-page .auth-visual.auth-genesis{background:radial-gradient(circle at 52% 41%,#1b663c 0,#0d2a1a 48%,#06180f 100%);padding:30px clamp(30px,5vw,76px) 35px;min-height:800px;position:relative;overflow:hidden;isolation:isolate;color:#e8fff0;display:flex;flex-direction:column;gap:0}
+.auth-genesis:before{content:'';position:absolute;inset:0;background:linear-gradient(120deg,transparent 38%,#b5f7be06 38.1%,transparent 38.3%),repeating-linear-gradient(0deg,transparent 0 45px,#d8ffdd08 46px 47px);pointer-events:none;z-index:-1}
+.auth-genesis:after{content:'';position:absolute;inset:18% -30%;width:auto;height:370px;border:0;border-radius:50%;background:radial-gradient(ellipse,#80f5a323,transparent 68%);box-shadow:none;filter:blur(28px);pointer-events:none;z-index:-1}
+.auth-genesis-top{display:flex;justify-content:space-between;align-items:center;gap:12px;position:relative;z-index:2}
+.auth-eyebrow,.auth-edition{font-size:9px;font-weight:850;letter-spacing:.15em;color:#c0eed0}.auth-edition{color:#8eba9d;font-size:8px}
+.auth-status-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#87f7ac;box-shadow:0 0 14px #87f7ac;margin-right:8px}
+.auth-identity-stage{height:min(520px,56vh);min-height:420px;display:grid;place-items:center;position:relative;flex:1}
+.auth-logo-reveal{width:min(420px,52vw);height:min(420px,52vw);min-width:320px;min-height:320px;position:relative;z-index:4;filter:drop-shadow(0 30px 48px #0008)}
+.auth-logo-reveal .logo-halo{width:93%;height:93%;inset:4%;background:radial-gradient(closest-side,#a8ffbe20 0,#71d38f21 30%,transparent 75%);box-shadow:0 0 110px #92fba329}
+.auth-logo-reveal .logo-plinth{bottom:34px;background:#0e2a1c;box-shadow:0 0 60px #b2f8bf38}
+.auth-orbit{position:absolute;border:1px solid #9ef4b42a;border-radius:50%;pointer-events:none;inset:auto;aspect-ratio:1}
+.auth-orbit-a{width:min(470px,90%);box-shadow:0 0 0 35px #a1ffb008,0 0 0 76px #a1ffb005}
+.auth-orbit-b{width:min(380px,77%);border-style:dashed;animation:auth-orbit-spin 68s linear infinite}
+.auth-orbit-c{width:min(525px,105%);border-color:#c2fbd014}
+.auth-stage-kicker{position:absolute;top:6%;left:50%;transform:translateX(-50%);font-size:9px;letter-spacing:.25em;font-weight:850;color:#8bb69a;white-space:nowrap}
+.auth-orbit-foot{position:absolute;bottom:2%;left:0;right:0;display:flex;justify-content:space-between;color:#92b7a0;font-size:9px;font-weight:800;letter-spacing:.13em}
+.auth-genesis-bottom{position:relative;z-index:2}.auth-genesis-bottom h2{font-size:clamp(37px,3.6vw,58px);line-height:1.06;letter-spacing:-.065em;color:#f2fff5;margin-bottom:13px;font-weight:900}
+.auth-genesis-bottom h2 em{font-style:normal;color:#b0eec4}.auth-genesis-bottom>p{font-size:13px;line-height:1.7;color:#b1d3b9;max-width:510px;margin:0 0 21px}
+.auth-genesis-controls{display:flex;flex-wrap:wrap;gap:8px}.auth-genesis-controls .motion-toggle{border:1px solid #9adca74c;color:#d7fae1;background:#f2fff909;border-radius:8px;font-size:10px;padding:9px 11px;cursor:pointer}.auth-genesis-controls .motion-toggle:hover{background:#dfffea1f}
+.auth-genesis-controls .motion-toggle[hidden]{display:none}
+.auth-genesis .genesis-fallback .sci-logo-fallback{display:block;filter:drop-shadow(12px 12px 0 #125b34) drop-shadow(0 24px 35px #0008);animation:auth-fallback-breathe 7s ease-in-out infinite}
+.auth-genesis .motion-paused .sci-logo-fallback{animation:none}
+.auth-genesis .fallback-replaying .sci-logo-fallback{animation:auth-fallback-arrival 1.3s ease-out 1 both}
+.auth-genesis-form-wrap{background:radial-gradient(circle at 70% 15%,#effaf1,#fbfdf9 48%);padding:clamp(30px,4vw,65px);display:flex;align-items:center;justify-content:center}
+.auth-form-surround{max-width:450px;width:100%}.auth-form-top{display:flex;gap:12px;align-items:center;margin-bottom:52px}
+.auth-form-top img{width:44px;height:44px;object-fit:contain}.auth-form-top b{display:block;letter-spacing:.1em;font-size:12px;color:#17492d}.auth-form-top small{display:block;font-size:9px;letter-spacing:.15em;color:#789982;margin-top:3px}
+.auth-genesis-form-wrap .auth-form{width:100%;max-width:none;border-radius:0}.auth-form-kicker{font-size:10px;color:#348457;letter-spacing:.16em;font-weight:900}
+.auth-genesis-form-wrap .auth-form h1{font-size:clamp(42px,4vw,61px);letter-spacing:-.07em;line-height:1.04;color:#152f20;margin:16px 0 14px}
+.auth-genesis-form-wrap .auth-form>p{color:#637d6d;font-size:13px;line-height:1.7;margin-bottom:36px}
+.auth-genesis-form-wrap .field{margin-bottom:18px}.auth-genesis-form-wrap .field label{font-size:11px;color:#2c5940}
+.auth-genesis-form-wrap .field input{min-height:53px;border-radius:9px;background:#fff;border:1px solid #cfe0d2;padding:13px 15px;font-size:13px}
+.auth-genesis-form-wrap .auth-submit{min-height:53px;font-size:13px;border-radius:9px;display:flex;align-items:center;justify-content:center;gap:12px;margin-top:12px}
+.auth-genesis-form-wrap .auth-code{line-height:1.6;padding:14px 16px;margin-top:26px;font-size:11px;background:#edf7ef;border:1px solid #d9eadc}
+.auth-privacy{display:flex;align-items:center;gap:8px;font-size:10px!important;margin-top:18px!important;color:#799080!important}
+.auth-form-bottom{display:flex;justify-content:space-between;gap:12px;margin-top:48px;padding-top:18px;border-top:1px solid #dce9dd;color:#86a18d;font-size:8px;letter-spacing:.12em;font-weight:800}
+@keyframes auth-orbit-spin{to{transform:rotate(360deg)}}
+@keyframes auth-fallback-breathe{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-13px) rotate(2deg)}}
+@keyframes auth-fallback-arrival{from{opacity:0;transform:translateY(60px) scale(.72);filter:blur(12px)}to{opacity:1;transform:none;filter:none}}
+@media(max-width:1080px){.auth-page.auth-genesis-page{grid-template-columns:minmax(0,.9fr) minmax(420px,1.1fr)}.auth-genesis-page .auth-visual.auth-genesis{padding:24px 30px}.auth-logo-reveal{min-width:300px;min-height:300px;width:350px;height:350px}}
+@media(max-width:850px){.auth-page.auth-genesis-page{display:flex;flex-direction:column}.auth-genesis-page .auth-visual.auth-genesis{min-height:420px;padding:24px 27px;display:flex}.auth-identity-stage{min-height:240px;height:240px}.auth-logo-reveal{min-width:0;min-height:0;width:255px;height:255px}.auth-genesis-bottom h2{font-size:31px}.auth-genesis-bottom>p{max-width:640px}.auth-edition{display:none}.auth-stage-kicker,.auth-orbit-foot{display:none}.auth-genesis-controls{margin-top:10px}.auth-genesis-form-wrap{padding:40px 28px}.auth-form-top{margin-bottom:34px}.auth-form-bottom{margin-top:35px}}
+@media(max-width:480px){.auth-genesis-page .auth-visual.auth-genesis{min-height:375px;padding:18px 20px}.auth-identity-stage{height:190px;min-height:190px}.auth-logo-reveal{width:214px;height:214px}.auth-genesis-bottom h2{font-size:26px}.auth-genesis-bottom>p{font-size:11px;margin:8px 0 13px}.auth-genesis-controls .motion-toggle{padding:7px 8px;font-size:9px}.auth-genesis-form-wrap{padding:28px 21px 54px}.auth-genesis-form-wrap .auth-form h1{font-size:43px}.auth-form-bottom span:last-child{display:none}}
+@media(prefers-reduced-motion:reduce){.auth-orbit-b,.auth-genesis .sci-logo-fallback{animation:none!important}}
+/* Keep the reveal controls reachable within typical 900px desktop viewports. */
+@media(min-width:851px){.auth-genesis-page .auth-visual.auth-genesis{min-height:700px}.auth-genesis-page .auth-identity-stage{height:auto;min-height:300px;flex:1}}
+@media(min-width:851px){.auth-genesis-page .auth-identity-stage{flex:0 0 385px;height:385px;min-height:0}}
+@media(min-width:851px){
+ .auth-genesis-form-wrap{padding:28px clamp(30px,3vw,45px)}
+ .auth-form-top{margin-bottom:24px}
+ .auth-genesis-form-wrap .auth-form h1{margin:13px 0 10px}
+ .auth-genesis-form-wrap .auth-form>p{margin-bottom:20px}
+ .auth-genesis-form-wrap .field{margin-bottom:12px}
+ .auth-genesis-form-wrap .auth-code{margin-top:14px}
+ .auth-privacy{margin-top:12px!important}
+ .auth-form-bottom{margin-top:21px;padding-top:12px}
+}
