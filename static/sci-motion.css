@@ -1,0 +1,78 @@
+/* SCI Connect V4.3 — SCI Signal: original motion footage + controlled physical-depth effects.
+   Layers are behind content; never animate operational data, forms, tables or modal dialogs. */
+:root{--sci-signal-poster:url('/static/assets/motion/sci-signal-poster.jpg')}
+.sci-signal-layer{position:absolute;inset:0;overflow:hidden;z-index:0;pointer-events:none;background:#08190f;isolation:isolate}
+.sci-signal-poster,.sci-signal-video,.sci-signal-tint{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.sci-signal-poster{background-image:var(--sci-signal-poster);background-repeat:no-repeat;background-position:center;background-size:cover;opacity:.57}
+.sci-signal-video{object-fit:cover;object-position:center;opacity:0;filter:brightness(.92) saturate(.90);transition:opacity 1.2s ease}
+.sci-signal-layer.sci-video-active .sci-signal-video{opacity:.52}
+.sci-signal-tint{z-index:2;background:linear-gradient(180deg,#06150da8 0%,#06130c5d 44%,#06160fdd 100%),radial-gradient(ellipse 50% 60% at 50% 50%,#06160f91,transparent 70%)}
+/* Hero video retains cinematic 3D logo as focal object and readable institutional typography. */
+.v3-genesis-hero{isolation:isolate}
+.v3-genesis-hero>.sci-signal-layer{z-index:0}
+.v3-genesis-hero>.cinema-grain{z-index:1;pointer-events:none}
+.v3-genesis-hero>.cinema-topline,.v3-genesis-hero>.cinema-intro,.v3-genesis-hero>.cinema-scene,.v3-genesis-hero>.cinema-bottom,.v3-genesis-hero>.cinema-bottom-line{position:relative;z-index:2}
+.v3-genesis-hero .sci-signal-layer .sci-signal-poster{opacity:.61}
+.v3-genesis-hero .sci-signal-layer.sci-video-active .sci-signal-video{opacity:.62}
+.v3-genesis-hero .sci-signal-tint{background:linear-gradient(180deg,#05150ee3 0%,#071c11a1 43%,#04130de3 100%),radial-gradient(ellipse 40% 44% at 50% 50%,#071a1080,transparent)}
+/* Animated sign-in backdrop, while the form remains on its own light/solid plane. */
+.auth-genesis-page .auth-visual.auth-genesis{isolation:isolate}
+.auth-genesis-page .auth-visual.auth-genesis>.sci-signal-layer{z-index:0}
+.auth-genesis-page .auth-genesis-top,.auth-genesis-page .auth-identity-stage,.auth-genesis-page .auth-genesis-bottom{position:relative;z-index:2}
+.auth-genesis-page .sci-signal-layer .sci-signal-tint{background:linear-gradient(180deg,#061b12cf 0%,#061b12a3 45%,#071810eb 100%)}
+/* Journal/club/about headers feature muted video movement behind the existing art direction. */
+.v3-public-heading>.sci-signal-layer{z-index:0}
+.v3-public-heading>.sci-signal-layer .sci-signal-poster{opacity:.44}
+.v3-public-heading>.sci-signal-layer.sci-video-active .sci-signal-video{opacity:.43}
+.v3-public-heading>.sci-signal-layer .sci-signal-tint{background:linear-gradient(90deg,#081c12eb 0%,#071b13a1 66%,#081a12d5 100%)}
+.v3-public-heading>.v3-page-head-grid{position:relative;z-index:2}
+.sci-ambient-toggle{display:inline-flex;align-items:center;justify-content:center;min-height:36px;white-space:nowrap}
+.sci-ambient-toggle:focus-visible{outline:2px solid #caf3d6;outline-offset:3px}
+.sci-public-ambient-control{position:absolute;right:clamp(18px,4vw,75px);bottom:20px;z-index:3;border:1px solid #c1e6cb61;border-radius:8px;background:#0d2c1cb5;color:#d5f4e0;padding:9px 14px;cursor:pointer;font-size:12px;font-weight:700;font-family:inherit;line-height:1.3}
+.sci-public-ambient-control:hover{background:#237346}
+.sci-public-ambient-control:focus-visible{outline:3px solid #c7ffda;outline-offset:3px}
+/* Kinetic but semantic typography, placed between existing real-content chapters. */
+.sci-signal-ribbon{background:#081c13;color:#f0fff3;position:relative;overflow:hidden;isolation:isolate;padding:24px 0 20px;border-top:1px solid #9fe9ad22;border-bottom:1px solid #96e2a522}
+.sci-signal-ribbon:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse 55% 80% at 48% 50%,#2f77452c,transparent 75%),repeating-linear-gradient(90deg,#8bdca507 0 1px,transparent 1px 75px)}
+.sci-signal-ribbon-inner{width:100%}
+.sci-signal-kicker{display:block;text-align:center;color:#a9dab9;font-size:9px;letter-spacing:.25em;font-weight:850;margin-bottom:18px}
+.sci-signal-marquee{width:100%;overflow:hidden;white-space:nowrap;mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.sci-signal-scroll{display:inline-block;width:max-content;font-family:var(--display);font-weight:900;font-size:clamp(26px,4.8vw,67px);line-height:1.15;letter-spacing:-.075em;color:#ecfff2;animation:sci-signal-drift 33s linear infinite;will-change:transform}
+.sci-signal-scroll b{color:#62c980;font-weight:400;padding:0 .45em}
+.sci-signal-line{max-width:1280px;margin:16px auto 0;padding:0 22px;display:flex;align-items:center;justify-content:space-between;gap:15px;font-size:11px;color:#a5c5b0}
+.sci-signal-line a{color:#c9f7d7;font-weight:800;text-decoration:underline;text-underline-offset:4px}
+@keyframes sci-signal-drift{from{transform:translateX(0)}to{transform:translateX(-45%)}}
+/* Entrance choreography: user-visible text stays in the DOM even without JS. */
+.sci-reveal{opacity:1;transform:none}
+@media(prefers-reduced-motion:no-preference){
+ .sci-motion-ready .sci-reveal:not(.sci-revealed){opacity:.65;transform:translateY(13px)}
+ .sci-motion-ready .sci-reveal{transition:opacity .58s cubic-bezier(.21,.65,.25,1),transform .58s cubic-bezier(.21,.65,.25,1);transition-delay:var(--sci-delay,0ms)}
+ .sci-motion-ready .sci-revealed{opacity:1;transform:translateY(0)}
+ .v3-app-heading{animation:sci-workspace-enter .36s ease-out both}
+ @keyframes sci-workspace-enter{from{opacity:.84;transform:translateY(7px)}to{opacity:1;transform:none}}
+}
+.sci-hover-light{--sci-mx:50%;--sci-my:50%;isolation:isolate}
+.sci-hover-light:after{content:"";position:absolute;inset:0;z-index:10;border-radius:inherit;pointer-events:none;opacity:0;background:radial-gradient(circle 190px at var(--sci-mx) var(--sci-my),#e3ffec36,transparent 72%);transition:opacity .35s}
+.sci-hover-light:hover:after,.sci-hover-light:focus-visible:after{opacity:1}
+/* Retain interactive focus and clear text in all states. */
+@media(max-width:750px){.sci-public-ambient-control{right:20px;bottom:12px;font-size:10px}.sci-signal-line{flex-wrap:wrap}.sci-signal-scroll{animation-duration:48s}}
+@media(prefers-reduced-motion:reduce){
+ .sci-signal-video{display:none!important}
+ .sci-signal-scroll{animation:none!important}
+ .sci-reveal{opacity:1!important;transform:none!important}
+ .sci-hover-light:after{display:none}
+}
+
+.sci-ambient-paused .sci-signal-scroll{animation-play-state:paused}
+.sci-ambient-toggle:disabled{opacity:.62;cursor:default}
+/* Friendly mascot greeting is a light CSS expression, not an unverified skeletal 3D animation. */
+@media(prefers-reduced-motion:no-preference){
+ #scibot-launch:hover img,#scibot-launch:focus-visible img{animation:sci-bot-greeting .72s ease-in-out 1 both}
+ #scibot-launch:before{content:'✦';position:absolute;left:42px;top:-10px;font-size:18px;color:#8ef2aa;opacity:0;pointer-events:none}
+ #scibot-launch:hover:before,#scibot-launch:focus-visible:before{animation:sci-bot-sparkle .85s ease-out 1 both}
+ .proposal-timeline-event:hover:before,.timeline-item:hover:before{box-shadow:0 0 0 5px #b3efd0,0 0 18px #56be82;transition:box-shadow .25s}
+ #toast.show:not(.error){animation:sci-confirm-pop .48s cubic-bezier(.2,.8,.2,1) 1}
+ @keyframes sci-bot-greeting{0%{transform:translateY(0) rotate(0)}26%{transform:translateY(-6px) rotate(-4deg)}55%{transform:translateY(-4px) rotate(5deg)}100%{transform:translateY(0) rotate(0)}}
+ @keyframes sci-bot-sparkle{0%{opacity:0;transform:translateY(5px) scale(.4)}28%{opacity:1}100%{opacity:0;transform:translateY(-17px) scale(1.3)}}
+ @keyframes sci-confirm-pop{0%{box-shadow:0 0 0 0 #87e3a080}55%{box-shadow:0 0 0 10px #87e3a012}100%{box-shadow:0 18px 52px #152f2699}}
+}
