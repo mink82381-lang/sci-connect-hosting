@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.log
+.env
+# Private runtime data: never commit databases, uploads, backups or QR signing keys
+data/*
+!data/.gitkeep
+uploads/*
+!uploads/.gitkeep
+uploads.*/
+backups/
+screenshots/*

@@ -1,0 +1,33 @@
+# SCI Connect V2 3D logo material reference
+newmtl SCI_LightGreen
+Kd 0.43 0.78 0.38
+Ks 0.30 0.50 0.31
+Ns 150
+newmtl SCI_LightGreenSide
+Kd 0.10 0.36 0.20
+Ks 0.30 0.50 0.31
+Ns 100
+newmtl SCI_Green
+Kd 0.08 0.65 0.30
+Ks 0.29 0.48 0.32
+Ns 150
+newmtl SCI_GreenSide
+Kd 0.04 0.29 0.16
+Ks 0.21 0.42 0.22
+Ns 90
+newmtl SCI_Charcoal
+Kd 0.13 0.22 0.23
+Ks 0.56 0.60 0.55
+Ns 170
+newmtl SCI_CharcoalSide
+Kd 0.06 0.12 0.12
+Ks 0.28 0.40 0.32
+Ns 70
+newmtl SCI_Mint
+Kd 0.65 0.88 0.62
+Ks 0.70 0.86 0.65
+Ns 200
+newmtl SCI_MintSide
+Kd 0.17 0.47 0.28
+Ks 0.45 0.65 0.48
+Ns 130
